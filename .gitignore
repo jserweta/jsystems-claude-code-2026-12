@@ -9,8 +9,9 @@ build/
 !.env.example
 secrets
 .DS_Store
-# Project skills in .agents/skills/ and skills-lock.json are committed: skills built
-# in class must reach the repository. .claude/skills/ holds the CLI's links to them.
+# Installed skills are not committed: restore them from skills-lock.json.
+# .claude/skills/ holds the CLI's links to .agents/skills/.
+.agents/skills/
 .claude/skills/
 __pycache__/
 *.pyc
