@@ -1,0 +1,109 @@
+{
+  "$source": "https://www.pracowniaserweta.pl/ (extracted 2026-12-03, desktop 1280px, computed styles + :root CSS variables --sw-*)",
+  "colors": {
+    "brand": {
+      "primary": "#065539",
+      "primaryText": "#fbf6ec",
+      "accent": "#ef9d32",
+      "accentText": "#170e09",
+      "ruby": "#af2934",
+      "emerald": "#177c52",
+      "cobalt": "#224fa7",
+      "copper": "#bb7146",
+      "error": "#b32228",
+      "errorBackground": "#fbecea",
+      "success": "#177c52"
+    },
+    "background": {
+      "default": "#faf4e9",
+      "card": "#fdfaf3",
+      "light": "#f1e5d0",
+      "lightAlt": "#f1e8da",
+      "dark": "#170e09",
+      "darkAlt": "#2e241d",
+      "overlay": "rgba(23, 14, 9, 0.85)"
+    },
+    "text": {
+      "primary": "#281910",
+      "secondary": "#69574b",
+      "muted": "#b0a290",
+      "onDark": "#f4ead9",
+      "onDarkMuted": "#b0a290",
+      "onPrimary": "#fbf6ec",
+      "onAccent": "#170e09"
+    },
+    "border": {
+      "default": "#ddcebe",
+      "input": "#d7c8b6",
+      "inputHover": "#b0a290",
+      "onDark": "rgba(244, 234, 217, 0.25)",
+      "onDarkButton": "rgba(244, 234, 217, 0.35)"
+    },
+    "gradient": {
+      "glassStripe": "linear-gradient(90deg, #af2934, #ef9d32, #177c52, #224fa7)",
+      "amberGlow": "radial-gradient(ellipse at 70% 40%, rgba(239,157,50,0.35), transparent 60%)"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "heading": "\"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+      "primary": "\"Jost\", Arial, sans-serif"
+    },
+    "fontWeights": { "regular": 400, "medium": 500, "semibold": 600 },
+    "fontSize": {
+      "xs": "11.5px",
+      "sm": "12px",
+      "base": "14px",
+      "md": "15px",
+      "lg": "16px",
+      "h3": "22px",
+      "h2": "46px",
+      "h1": "96px"
+    },
+    "lineHeight": { "tight": "0.95", "heading": "1.05", "base": "1.5" },
+    "letterSpacing": {
+      "heading": "-0.01em",
+      "body": "normal",
+      "small": "0.04em",
+      "button": "0.02em",
+      "eyebrow": "0.22em"
+    },
+    "headingStyle": "Cormorant Garamond 500, accent words in italic set in #ef9d32"
+  },
+  "spacing": {
+    "1": "4px", "2": "8px", "3": "12px", "4": "16px",
+    "5": "20px", "6": "24px", "7": "28px", "8": "32px",
+    "10": "40px", "14": "56px"
+  },
+  "borderRadius": {
+    "none": "0px",
+    "xs": "2px",
+    "sm": "4px",
+    "md": "6px",
+    "full": "999px",
+    "circle": "50%"
+  },
+  "shadow": {
+    "none": "none",
+    "amberGlow": "0 18px 50px -18px rgba(239, 157, 50, 0.55)"
+  },
+  "components": {
+    "button": {
+      "accent": { "backgroundColor": "#ef9d32", "color": "#170e09", "border": "1px solid transparent", "padding": "0 26px", "height": "50px", "borderRadius": "4px", "fontSize": "15px", "fontWeight": 500, "letterSpacing": "0.3px", "boxShadow": "0 18px 50px -18px rgba(239,157,50,0.55)", "icon": "trailing arrow →" },
+      "accentLarge": { "backgroundColor": "#ef9d32", "color": "#170e09", "padding": "0 32px", "height": "58px", "borderRadius": "4px", "fontSize": "16px", "fontWeight": 500 },
+      "primary": { "backgroundColor": "#065539", "color": "#fbf6ec", "border": "1px solid transparent", "padding": "0 32px", "height": "58px", "borderRadius": "4px", "fontSize": "16px", "fontWeight": 500 },
+      "outline": { "backgroundColor": "transparent", "color": "#281910", "border": "1px solid #ddcebe", "padding": "0 26px", "height": "50px", "borderRadius": "4px", "fontSize": "15px", "fontWeight": 500 },
+      "outlineOnDark": { "backgroundColor": "transparent", "color": "#f4ead9", "border": "1px solid rgba(244,234,217,0.35)", "padding": "0 26px", "height": "50px", "borderRadius": "4px", "fontSize": "15px", "fontWeight": 500 }
+    },
+    "topBar": { "backgroundColor": "#170e09", "color": "#f4ead9", "mutedColor": "#b0a290", "height": "36px", "fontSize": "12px", "letterSpacing": "0.48px" },
+    "header": { "backgroundColor": "#faf4e9", "logoMarkSize": "38px", "wordmarkFont": "Cormorant Garamond", "taglineStyle": "uppercase, letter-spaced, small" },
+    "nav": { "color": "#281910", "fontSize": "14px", "fontWeight": 400, "letterSpacing": "0.56px", "padding": "10px 16px", "textTransform": "none" },
+    "eyebrow": { "color": "#065539", "colorOnDark": "#ef9d32", "fontSize": "11.5px", "fontWeight": 500, "letterSpacing": "2.53px", "textTransform": "uppercase" },
+    "link": { "color": "#065539", "fontSize": "14px", "letterSpacing": "0.56px", "icon": "trailing arrow →" },
+    "input": { "backgroundColor": "#fdfaf3", "border": "1px solid #d7c8b6", "borderHover": "#b0a290", "borderRadius": "4px", "padding": "10px 12px", "fontSize": "14px", "height": "42px", "onDark": { "backgroundColor": "transparent", "color": "#f4ead9", "border": "1px solid rgba(244,234,217,0.25)" } },
+    "checkbox": { "borderRadius": "2px", "checkedBackground": "#065539", "checkedColor": "#fbf6ec" },
+    "card": { "backgroundColor": "#fdfaf3", "borderRadius": "2px", "imageOverlay": "dark gradient bottom, title in Cormorant on #f4ead9" },
+    "footer": { "backgroundColor": "#170e09", "color": "#b0a290", "headingColor": "#ef9d32", "padding": "56px 0 30px", "fontSize": "14px", "topBorder": "glassStripe gradient" },
+    "badges": { "sale": "#af2934", "new": "#177c52", "recommended": "#224fa7", "hit": "#bb7146" }
+  }
+}
