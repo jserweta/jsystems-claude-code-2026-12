@@ -121,6 +121,11 @@
     ]
   },
   "plansDirectory": "./docs/plans",
+  "statusLine": {
+    "type": "command",
+    "command": "bash .claude/statusline.sh",
+    "refreshInterval": 30
+  },
   "hooks": {
     "PreToolUse": [
       {
