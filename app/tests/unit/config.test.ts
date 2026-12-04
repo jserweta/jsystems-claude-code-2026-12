@@ -21,7 +21,8 @@ describe("config parsing (ADR-000 §7, TAC-05, TAC-08)", () => {
     expect(c.JEV_TIMEOUT_MS).toBe(10000);
     expect(c.UPLOAD_MAX_BYTES).toBe(10485760);
     expect(c.DECISION_REASONING_EFFORT).toBe("medium");
-    expect(c.ENABLE_ANALYTICS).toBe(false);
+    expect(c.ENABLE_ANALYTICS).toBe(true);
+    expect(parseConfig({ ...valid, ENABLE_ANALYTICS: "false" }).ENABLE_ANALYTICS).toBe(false);
     expect(c.DATA_DIR).toBe("./data");
   });
 

@@ -72,7 +72,8 @@ export const ConfigSchema = z.object({
   ENABLE_ANALYTICS: z
     .string()
     .optional()
-    .transform((v) => v?.trim().toLowerCase() === "true"),
+    // Phase 3 is delivered, so analytics is on unless explicitly disabled (ADR-000 §7).
+    .transform((v) => (v === undefined || v.trim() === "" ? true : v.trim().toLowerCase() === "true")),
 });
 
 export type AppConfig = z.output<typeof ConfigSchema>;
