@@ -1,60 +1,23 @@
-# App
+# Hardware Service Decision Copilot (PoC)
 
-This folder will contain the application built during the course.
+Support agents enter a complaint or return with one photo; the app proposes a decision from three layers — deterministic rules on real order data, typed judgments from the Jev decision model and a reasoning LLM agent — and continues the case in a streamed Polish chat. Specification: [`../docs/PRD.md`](../docs/PRD.md) and [`../docs/ADR/`](../docs/ADR/).
 
-## How to start
+## Run it (PowerShell, Node 24)
 
-The app is scaffolded live during the course through a structured process:
+```powershell
+npm install
+npm run db:seed
+npm run dev
+```
 
-1. **Research** — use agents to research and validate the project idea
-2. **PRD** — generate a Product Requirements Document (`../docs/PRD.md`)
-3. **ADR** — generate Architecture Decision Records (`../docs/ADR/`) to choose the tech stack
-4. **Scaffold** — use the chosen boilerplate (`create-next-app`, AI SDK starter, Mastra, etc.)
-5. **Implement** — build features with agents using TDD
+Configuration comes from the process environment or `app/.env.local` (see `.env.example`): `OPENROUTER_API_KEY`, `LLM_MODEL`, `JEV_MODEL` are required. Open http://localhost:3000.
 
-## Checklist
+## Test it
 
-Use this checklist during scaffolding. Some items are provided by the boilerplate (e.g. `create-next-app` ships `tsconfig.json`, ESLint config). Others you add explicitly.
+```powershell
+npm test
+```
 
-### Project setup
-- [ ] Choose framework (Next.js, Express+Vite, Mastra, other) — record in ADR
-- [ ] Initialize project (e.g. `npx create-next-app@latest` or equivalent)
-- [ ] TypeScript config (`tsconfig.json`)
-- [ ] Package manager chosen (npm / pnpm / bun)
+One command, always against the real OpenRouter models and Jev (no mocks, ADR-000 D-07). It costs a few cents per run and prints the cost.
 
-### Code quality
-- [ ] ESLint config (`eslint.config.js`)
-- [ ] Prettier config (`.prettierrc`, `.prettierignore`)
-- [ ] `.editorconfig` (optional but recommended)
-
-### Testing
-- [ ] Unit/integration test runner (Vitest / Jest)
-- [ ] E2E test runner (Playwright)
-- [ ] Test setup file (e.g. `test-setup.ts` with Testing Library matchers)
-
-### Environment
-- [ ] `.env.example` with required env vars (API keys, ports)
-- [ ] `.env` created locally (gitignored)
-- [ ] `.gitignore` (node_modules, .env, build output, etc.)
-
-### AI integration
-- [ ] Vercel AI SDK (`ai` package) or equivalent
-- [ ] API route / endpoint for chat
-- [ ] Model configuration (provider, model name, API key from env)
-
-### Design
-- [ ] Design tokens (`../assets/design-tokens.json`)
-- [ ] Tailwind CSS or equivalent
-- [ ] Logo and favicon (`../assets/`)
-- [ ] Design system doc (`../docs/design-guidelines.md`)
-
-### Documentation
-- [ ] PRD (`../docs/PRD.md`)
-- [ ] ADRs (`../docs/ADR/`)
-- [ ] AGENTS.md in `app/` with stack-specific rules
-
-## Notes
-
-- Don't create config files manually if the boilerplate provides them — it leads to conflicts.
-- Let the agent research and recommend the right boilerplate based on the ADR decisions.
-- Keep this folder organized: separate routes, components, domain logic, and tests.
+Agent and contributor rules: [`AGENTS.md`](AGENTS.md).
