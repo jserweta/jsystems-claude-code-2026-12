@@ -4,8 +4,7 @@ Rules (ADR-006 §3.4, `assets/example-images/README.md`): these labels describe 
 photo. They are used only to set `expected_decision` / `expected_next_step` for evaluation cases whose outcome
 depends on the photo. They are **never** sent to any model, and the images are never renamed, cropped or generated.
 
-**Status: DRAFT — prepared by the implementing agent (Claude) on 2026-12-04 by viewing each file. Awaiting human
-sign-off (plan P2-03: "a human labels images").** A reviewer confirms or corrects each row and signs below.
+**Status: APPROVED — drafted by the implementing agent (Claude) on 2026-12-04 by viewing each file; approved as they are by the product owner on 2026-12-04 (plan P2-03).**
 
 | File | Device | Visible condition | Damage | Signs of use | Complete set / box | Label used in eval |
 |---|---|---|---|---|---|---|
@@ -21,4 +20,4 @@ How cases use the labels:
 - Complaint with user-caused damage (drop / impact) → `phone-1.jpg`, `laptop-1.png` (`damaged-impact`).
 - Complaints about functional defects with no visible damage → `laptop-2.webp`, `phone-2.jpeg`.
 
-Sign-off: ________________________ (name, date)
+Sign-off: product owner, 2026-12-04 (approved without changes).
