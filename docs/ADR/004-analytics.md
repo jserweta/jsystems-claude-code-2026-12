@@ -272,3 +272,14 @@ flowchart LR
 - TAC-004-02: For every attack string in the guard test list, at least two independent layers (guard and authorizer, or guard and read-only) reject it. Each layer is tested alone with the others disabled.
 - TAC-004-03: `sql_audit_log` row count equals the number of `runSql` tool calls in a session.
 - TAC-004-04: A query exceeding the timeout never blocks a concurrent `GET /api/orders/{id}` for more than 200 ms.
+
+---
+
+## 9. Implementation notes (2026-12-04)
+
+- **AN-02 amended — child process instead of a worker thread.** The independent Phase 3 review reproduced on Node 24.22.1 that `worker.terminate()` does not stop a worker that is inside a native `node:sqlite` call: after a timeout the runaway recursive query kept a CPU core busy (even `process.exit` hung). `scripts/sql-worker.mjs` therefore runs as a short-lived child process (`node --max-old-space-size=256 scripts/sql-worker.mjs`, input on stdin, one JSON line on stdout), and the runner kills it with `SIGKILL` on timeout. The integration test asserts the process no longer exists after the timeout, not only that the promise resolved. Cost: tens of ms more per query than a worker. Cells longer than 2 000 characters are cut, and output above 8 MB is refused, so large results cannot exhaust memory.
+- **Worker path under `next build`:** the runner spawns the script by absolute path from `process.cwd()` with `/* turbopackIgnore: true */`; `next start` must run with `app/` as the working directory.
+- **Authorizer detail:** SQLite reports a null database name for CTE and subquery reads, so the worker allows null-schema reads only for allowlisted names and CTE aliases and denies real non-allowlisted tables and `sqlite_*` / `pragma_*` names. Table-valued functions such as `json_each` are reported as `main.<name>` and are denied.
+- **Correction limit:** only failed attempts count (the original plus 2 corrections); successful multi-step queries in one turn are bounded by `isStepCount(6)`.
+- **Ambiguity detection** uses Unicode-aware word boundaries and full inflected month names (JS `\b` is ASCII-only and matched "maj" inside "mają").
+- **`ENABLE_ANALYTICS`** now defaults to `true` (Phase 3 delivered); set it to `false` to hide the page and routes.
