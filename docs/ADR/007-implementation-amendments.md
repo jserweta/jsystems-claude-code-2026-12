@@ -1,7 +1,7 @@
 # ADR-007: Implementation Amendments (test stages per phase, eval isolation, latency, lint, env loading)
 
 **Date:** 2026-12-03
-**Status:** Accepted — 2026-12-04, when the product owner instructed the agent to implement [the implementation plan](../plans/hsdc-implementation-plan.md) in full
+**Status:** Accepted — 2026-12-04, when the product owner instructed the agent to implement [the implementation plan](https://github.com/jserweta/jsystems-claude-code-2026-12/blob/c6d6bf0/docs/plans/hsdc-implementation-plan.md) (deleted after the merge of PR #4, as its Definition of Done requires; Git history keeps it) in full
 **Relates to:** [ADR-000](000-main-architecture.md) §7, D-07; [ADR-003](003-data-and-persistence.md) §3.7; [ADR-006](006-testing-and-evaluation.md) §3.1, §3.4; PRD AC-37
 
 ---
