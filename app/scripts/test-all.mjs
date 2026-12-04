@@ -191,11 +191,11 @@ if (existsSync(e2eDir) && readdirSync(e2eDir).some((f) => f.endsWith(".spec.ts")
     mkdirSync(e2eData, { recursive: true });
     const seed = run(process.execPath, ["scripts/db-seed.mjs", "--data-dir", e2eData, "--quiet"]);
     if (seed.status !== 0) return { ok: false, error: "seeding the E2E data dir failed" };
-    const build = run(npm, ["run", "build"], { DATA_DIR: e2eData, NEXT_TELEMETRY_DISABLED: "1" }, { shell: process.platform === "win32" });
+    const build = run(npm, ["run", "build"], { DATA_DIR: e2eData, NEXT_TELEMETRY_DISABLED: "1", ENABLE_ANALYTICS: "true" }, { shell: process.platform === "win32" });
     if (build.status !== 0) return { ok: false, error: "next build failed" };
     const json = path.join(runDir, "playwright.json");
     const pw = path.join(appRoot, "node_modules", "@playwright", "test", "cli.js");
-    const r = run(process.execPath, [pw, "test"], { ...commonEnv, DATA_DIR: e2eData, E2E_DATA_DIR: e2eData, PLAYWRIGHT_JSON_OUTPUT_NAME: json });
+    const r = run(process.execPath, [pw, "test"], { ...commonEnv, DATA_DIR: e2eData, E2E_DATA_DIR: e2eData, ENABLE_ANALYTICS: "true", PLAYWRIGHT_JSON_OUTPUT_NAME: json });
     let passed = 0;
     let failed = 0;
     let skipped = 0;

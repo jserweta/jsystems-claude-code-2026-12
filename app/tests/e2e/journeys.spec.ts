@@ -67,8 +67,8 @@ test("E2E-1 complaint: order 1612, phone-1.jpg, follow-up with a tool, confirm (
   });
   const text = await firstMessageText(page);
   expectSectionsInOrder(text);
-  await expect(page.getByText("Gwarancja 24 mies.: spełniona")).toBeVisible();
-  await expect(page.getByText("Znany problem: nieobjęty gwarancją")).toBeVisible();
+  await expect(page.getByText("Gwarancja 24 mies.: spełniona", { exact: true })).toBeVisible();
+  await expect(page.getByText("Znany problem: nieobjęty gwarancją", { exact: true })).toBeVisible();
   for (const q of ["Zgodność ze znanym problemem", "Uszkodzenie z winy użytkownika", "Rekomendowana decyzja"]) {
     await expect(page.getByText(q).first()).toBeVisible();
   }
@@ -100,10 +100,10 @@ test("E2E-2 return: order 4897 day 15, laptop-1.png (JPEG named .png), override 
   const text = await firstMessageText(page);
   expectSectionsInOrder(text);
   expect(text).toContain("Decyzja: Odrzucono");
-  const windowRule = page.getByText("Okno zwrotu 14 dni: niespełnione");
+  const windowRule = page.getByText("Okno zwrotu 14 dni: niespełnione", { exact: true });
   await expect(windowRule).toBeVisible();
   await expect(windowRule.locator("..")).toContainText("twarda");
-  await expect(page.getByText("Dni od zakupu: 15")).toBeVisible();
+  await expect(page.getByText("Dni od zakupu: 15", { exact: true })).toBeVisible();
   // Thumbnail served by GET /api/cases/{id}/image loads.
   const img = page.locator('img[src*="/api/cases/"]').first();
   await expect(img).toBeVisible();
