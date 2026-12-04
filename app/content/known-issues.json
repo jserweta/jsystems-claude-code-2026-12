@@ -1,0 +1,162 @@
+[
+  {
+    "productId": 1,
+    "productName": "Nexon X15",
+    "cardFile": "nexon-x15.md",
+    "status": "covered",
+    "batch": {
+      "from": "2025-10-01",
+      "to": "2026-12-31"
+    },
+    "symptomKeywords": [
+      "bateria",
+      "degradacja",
+      "wyłączenia",
+      "pojemność"
+    ],
+    "cardQuote": "Znany problem: w partiach produkcyjnych 2025-Q4 i 2026 przyspieszona degradacja ogniwa baterii - objawy: spadek do <60% pojemnosci w 6 miesiecy, nagle wylaczenia przy 20-30% wskazania. Reklamacje z tym objawem kwalifikuja sie do wymiany baterii lub urzadzenia w ramach gwarancji.",
+    "remedy": "Wymiana baterii lub urządzenia w ramach gwarancji."
+  },
+  {
+    "productId": 2,
+    "productName": "Nexon X13 Air",
+    "cardFile": "nexon-x13-air.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [
+      "zawiasy",
+      "pokrywa"
+    ],
+    "cardQuote": "Brak znanych wad seryjnych.",
+    "remedy": "Brak wady seryjnej; zawiasy są wrażliwe na otwieranie za róg pokrywy, ocena indywidualna."
+  },
+  {
+    "productId": 3,
+    "productName": "Aurix ProBook 14",
+    "cardFile": "aurix-probook-14.md",
+    "status": "not_covered",
+    "batch": null,
+    "symptomKeywords": [
+      "migotanie",
+      "ekran",
+      "OLED",
+      "sterownik"
+    ],
+    "cardQuote": "Sporadyczne migotanie ekranu OLED przy 90 Hz po aktualizacji sterownika 31.0.101 - usuwane aktualizacja firmware, nie kwalifikuje sie jako wada sprzetowa.",
+    "remedy": "Aktualizacja firmware; to nie jest wada sprzętowa."
+  },
+  {
+    "productId": 4,
+    "productName": "Velar Slim 17",
+    "cardFile": "velar-slim-17.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [],
+    "cardQuote": "Brak znanych wad seryjnych.",
+    "remedy": "Brak znanych wad seryjnych; ocena według polityki ogólnej."
+  },
+  {
+    "productId": 5,
+    "productName": "Pixelon P9 Pro",
+    "cardFile": "pixelon-p9-pro.md",
+    "status": "not_covered",
+    "batch": null,
+    "symptomKeywords": [
+      "szkło",
+      "pęknięcie",
+      "upadek"
+    ],
+    "cardQuote": "Szklo tylne podatne na pekniecia przy upadku z <1 m - uszkodzenie mechaniczne, nie podlega gwarancji, mozliwa platna naprawa.",
+    "remedy": "Uszkodzenie mechaniczne, poza gwarancją; możliwa płatna naprawa."
+  },
+  {
+    "productId": 6,
+    "productName": "Pixelon P9 Lite",
+    "cardFile": "pixelon-p9-lite.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [],
+    "cardQuote": "Brak znanych wad seryjnych.",
+    "remedy": "Brak znanych wad seryjnych; ocena według polityki ogólnej."
+  },
+  {
+    "productId": 7,
+    "productName": "Nexon Tab S8",
+    "cardFile": "nexon-tab-s8.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [
+      "rysik"
+    ],
+    "cardQuote": "Rysik sprzedawany osobno - brak rysika nie jest brakiem kompletu.",
+    "remedy": "Brak wady seryjnej; brak rysika nie oznacza niekompletnego zestawu."
+  },
+  {
+    "productId": 8,
+    "productName": "Aurix View 27Q",
+    "cardFile": "aurix-view-27q.md",
+    "status": "not_covered",
+    "batch": null,
+    "symptomKeywords": [
+      "martwe piksele",
+      "subpiksele",
+      "matryca"
+    ],
+    "cardQuote": "Do 3 martwych subpikseli miesci sie w normie ISO - nie kwalifikuje sie do reklamacji.",
+    "remedy": "Do 3 martwych subpikseli mieści się w normie ISO i nie podlega reklamacji; przy większej liczbie decyduje polityka ogólna."
+  },
+  {
+    "productId": 9,
+    "productName": "SonicWave ANC 700",
+    "cardFile": "sonicwave-anc-700.md",
+    "status": "covered",
+    "batch": {
+      "from": null,
+      "to": "2024-10-31"
+    },
+    "symptomKeywords": [
+      "trzeszczenie",
+      "słuchawka",
+      "ANC",
+      "prawa"
+    ],
+    "cardQuote": "Pierwsze partie (do 2024-10): trzeszczenie prawej sluchawki przy ANC - wada uznawana, wymiana na nowy egzemplarz.",
+    "remedy": "Wymiana na nowy egzemplarz."
+  },
+  {
+    "productId": 10,
+    "productName": "Velar Watch 2",
+    "cardFile": "velar-watch-2.md",
+    "status": "not_covered",
+    "batch": null,
+    "symptomKeywords": [
+      "nurkowanie",
+      "woda",
+      "uszczelnienie"
+    ],
+    "cardQuote": "Uszczelnienie 5 ATM - uszkodzenia po nurkowaniu z aparatura nie podlegaja gwarancji.",
+    "remedy": "Uszkodzenia po nurkowaniu z aparaturą nie podlegają gwarancji."
+  },
+  {
+    "productId": 11,
+    "productName": "PrimeLink AX6 Router",
+    "cardFile": "primelink-ax6-router.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [],
+    "cardQuote": "Brak znanych wad seryjnych.",
+    "remedy": "Brak znanych wad seryjnych; ocena według polityki ogólnej."
+  },
+  {
+    "productId": 12,
+    "productName": "Nexon X15 Creator",
+    "cardFile": "nexon-x15-creator.md",
+    "status": "no_known_defect",
+    "batch": null,
+    "symptomKeywords": [
+      "bateria"
+    ],
+    "cardQuote": "Wariant Creator NIE jest objety problemem baterii modelu X15 (inne ogniwo, 80 Wh).",
+    "remedy": "Brak znanej wady; wariant Creator nie jest objęty problemem baterii modelu X15."
+  }
+]
