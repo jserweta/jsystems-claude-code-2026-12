@@ -1,0 +1,12 @@
+{
+  "jevModel": "typesafe/jev-1.13",
+  "tunedOn": "2026-12-04 eval run2 (35 cases): grid of 1911 settings, initial values kept as best (next step 35/35, 0 unsafe auto)",
+  "noul": {
+    "matches_known_issue": { "yesMin": 0.7, "noMax": 0.3 },
+    "user_caused_damage": { "yesMin": 0.7, "noMax": 0.3 }
+  },
+  "choice": {
+    "recommended_decision": { "min": 0.6 },
+    "next_step": { "min": 0.6, "autoMin": 0.8 }
+  }
+}
